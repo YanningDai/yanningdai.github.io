@@ -34,7 +34,7 @@ const PUBLICATIONS = [
     image: "figures/pub_avatar_showcase.gif",
     imageClass: "avatar-preview",
     links: [
-      { label: "Paper",   url: "https://arxiv.org/pdf/2512.14329" },
+      { label: "Paper",   url: "https://www.science.org/doi/10.1126/sciadv.aeh3739" },
       { label: "Code", url: "https://github.com/YanningDai/StrokeAvatar" },
     ]
   },
